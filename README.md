@@ -1,4 +1,4 @@
-# V-Quran Bot 2026
+# MHD Warrior Bot 2026/2027
 
 <div align="center">
 
